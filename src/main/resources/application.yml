@@ -42,7 +42,7 @@ app:
     length: 6
     expiry-minutes: 5
   cors:
-    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173}
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173,https://etims-receipts.midasdigi.com}
   storage:
     # Point this at the PHP app's webroot (FCPATH) — the directory that
     # CONTAINS "uploads/", not the uploads folder itself. Every path
