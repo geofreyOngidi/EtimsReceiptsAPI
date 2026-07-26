@@ -1,0 +1,8 @@
+logging:
+  level:
+    com.taxscanner.api: DEBUG
+    org.hibernate.SQL: DEBUG
+
+app:
+  twilio:
+    enabled: false

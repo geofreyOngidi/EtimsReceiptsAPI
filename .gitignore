@@ -1,0 +1,9 @@
+target/
+*.class
+.env
+shared-webroot/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+HELP.md

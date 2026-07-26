@@ -1,0 +1,15 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: taxscanner-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: taxscanner
+      MYSQL_ROOT_PASSWORD: ${DB_PASSWORD:-rootpassword}
+    ports:
+      - "3306:3306"
+    volumes:
+      - taxscanner-mysql-data:/var/lib/mysql
+
+volumes:
+  taxscanner-mysql-data:
