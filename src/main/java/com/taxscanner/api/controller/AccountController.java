@@ -14,6 +14,7 @@ import java.util.List;
 
 /** See API contract section 3 for the full request/response shapes. */
 @RestController
+
 @RequestMapping("/api/accounts")
 public class AccountController {
 
@@ -22,6 +23,7 @@ public class AccountController {
     public AccountController(AccountService accountService) {
         this.accountService = accountService;
     }
+
 
     @GetMapping
     public ResponseEntity<List<AccountDto>> listMyAccounts() {
